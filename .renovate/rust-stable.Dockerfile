@@ -1,1 +1,1 @@
-FROM rust:1.91.1
+FROM rust:1.101.0
